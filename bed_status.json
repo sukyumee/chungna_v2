@@ -4,247 +4,225 @@
     "plant_date": "2025-09-27",
     "seed_date": "2026-08-29",
     "prediction": {
-      "seed_days": 123,
-      "plant_days": 459,
+      "seed_days": 124,
+      "plant_days": 460,
       "varieties": {
         "버터헤드": {
-          "current_weight_g": 2301.2,
+          "current_weight_g": 2310.9,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
-          "current_weight_g": 1605.2,
+          "current_weight_g": 1613.5,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
   "19": {
     "bed_id": 19,
     "plant_date": "2025-09-24",
     "seed_date": "2026-08-28",
     "prediction": {
-      "seed_days": 124,
-      "plant_days": 462,
+      "seed_days": 125,
+      "plant_days": 463,
       "varieties": {
         "버터헤드": {
-          "current_weight_g": 2318.9,
+          "current_weight_g": 2328.6,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
-          "current_weight_g": 1618.3,
+          "current_weight_g": 1626.6,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
   "18": {
     "bed_id": 18,
     "plant_date": "2025-09-24",
     "seed_date": "2026-08-28",
     "prediction": {
-      "seed_days": 124,
-      "plant_days": 462,
+      "seed_days": 125,
+      "plant_days": 463,
       "varieties": {
         "버터헤드": {
-          "current_weight_g": 2318.9,
+          "current_weight_g": 2328.6,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
-          "current_weight_g": 1618.3,
+          "current_weight_g": 1626.6,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
   "17": {
     "bed_id": 17,
     "plant_date": "2025-09-24",
     "seed_date": "2026-08-26",
     "prediction": {
-      "seed_days": 126,
-      "plant_days": 462,
+      "seed_days": 127,
+      "plant_days": 463,
       "varieties": {
         "버터헤드": {
-          "current_weight_g": 2330.3,
+          "current_weight_g": 2340.0,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
-          "current_weight_g": 1630.0,
+          "current_weight_g": 1638.3,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
   "16": {
     "bed_id": 16,
     "plant_date": "2025-09-23",
     "seed_date": "2026-08-26",
     "prediction": {
-      "seed_days": 126,
-      "plant_days": 463,
+      "seed_days": 127,
+      "plant_days": 464,
       "varieties": {
         "버터헤드": {
-          "current_weight_g": 2334.3,
+          "current_weight_g": 2344.0,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
-          "current_weight_g": 1632.4,
+          "current_weight_g": 1640.7,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
   "15": {
     "bed_id": 15,
     "plant_date": "2025-09-21",
     "seed_date": "2026-08-24",
     "prediction": {
-      "seed_days": 128,
-      "plant_days": 465,
+      "seed_days": 129,
+      "plant_days": 466,
       "varieties": {
         "버터헤드": {
-          "current_weight_g": 2353.7,
+          "current_weight_g": 2363.4,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
-          "current_weight_g": 1649.0,
+          "current_weight_g": 1657.2,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
   "14": {
     "bed_id": 14,
     "plant_date": "2025-09-20",
     "seed_date": "2026-08-23",
     "prediction": {
-      "seed_days": 129,
-      "plant_days": 466,
+      "seed_days": 130,
+      "plant_days": 467,
       "varieties": {
         "버터헤드": {
-          "current_weight_g": 2363.4,
+          "current_weight_g": 2373.1,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
-          "current_weight_g": 1657.2,
+          "current_weight_g": 1665.5,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
   "13": {
     "bed_id": 13,
     "plant_date": "2025-09-20",
     "seed_date": "2026-08-23",
     "prediction": {
-      "seed_days": 129,
-      "plant_days": 466,
+      "seed_days": 130,
+      "plant_days": 467,
       "varieties": {
         "버터헤드": {
-          "current_weight_g": 2363.4,
+          "current_weight_g": 2373.1,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
-          "current_weight_g": 1657.2,
+          "current_weight_g": 1665.5,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
   "12": {
     "bed_id": 12,
     "plant_date": "2025-09-19",
     "seed_date": "2026-08-21",
     "prediction": {
-      "seed_days": 131,
-      "plant_days": 467,
+      "seed_days": 132,
+      "plant_days": 468,
       "varieties": {
         "버터헤드": {
-          "current_weight_g": 2378.8,
+          "current_weight_g": 2388.5,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
-          "current_weight_g": 1671.3,
+          "current_weight_g": 1679.6,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
   "11": {
     "bed_id": 11,
     "plant_date": "2025-09-16",
     "seed_date": "2026-08-18",
     "prediction": {
-      "seed_days": 134,
-      "plant_days": 470,
+      "seed_days": 135,
+      "plant_days": 471,
       "varieties": {
         "버터헤드": {
-          "current_weight_g": 2407.9,
+          "current_weight_g": 2417.5,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
-          "current_weight_g": 1696.1,
+          "current_weight_g": 1704.4,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
   "10": {
     "bed_id": 10,
     "plant_date": "2025-09-15",
     "seed_date": "2026-08-18",
-    "prediction": {
-      "seed_days": 134,
-      "plant_days": 471,
-      "varieties": {
-        "버터헤드": {
-          "current_weight_g": 2411.9,
-          "days_remaining": 0,
-          "target_date": "2026-12-30"
-        },
-        "카이피라": {
-          "current_weight_g": 1698.5,
-          "days_remaining": 0,
-          "target_date": "2026-12-30"
-        }
-      }
-    },
-    "updated_at": "2026-12-30"
-  },
-  "9": {
-    "bed_id": 9,
-    "plant_date": "2025-09-14",
-    "seed_date": "2026-08-17",
     "prediction": {
       "seed_days": 135,
       "plant_days": 472,
@@ -252,21 +230,21 @@
         "버터헤드": {
           "current_weight_g": 2421.6,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
           "current_weight_g": 1706.8,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
-  "8": {
-    "bed_id": 8,
-    "plant_date": "2025-09-13",
-    "seed_date": "2026-08-16",
+  "9": {
+    "bed_id": 9,
+    "plant_date": "2025-09-14",
+    "seed_date": "2026-08-17",
     "prediction": {
       "seed_days": 136,
       "plant_days": 473,
@@ -274,43 +252,43 @@
         "버터헤드": {
           "current_weight_g": 2431.3,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
           "current_weight_g": 1715.1,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
+  },
+  "8": {
+    "bed_id": 8,
+    "plant_date": "2025-09-13",
+    "seed_date": "2026-08-16",
+    "prediction": {
+      "seed_days": 137,
+      "plant_days": 474,
+      "varieties": {
+        "버터헤드": {
+          "current_weight_g": 2441.0,
+          "days_remaining": 0,
+          "target_date": "2026-12-31"
+        },
+        "카이피라": {
+          "current_weight_g": 1723.3,
+          "days_remaining": 0,
+          "target_date": "2026-12-31"
+        }
+      }
+    },
+    "updated_at": "2026-12-31"
   },
   "7": {
     "bed_id": 7,
     "plant_date": "2025-09-12",
     "seed_date": "2026-08-14",
-    "prediction": {
-      "seed_days": 138,
-      "plant_days": 474,
-      "varieties": {
-        "버터헤드": {
-          "current_weight_g": 2446.6,
-          "days_remaining": 0,
-          "target_date": "2026-12-30"
-        },
-        "카이피라": {
-          "current_weight_g": 1729.2,
-          "days_remaining": 0,
-          "target_date": "2026-12-30"
-        }
-      }
-    },
-    "updated_at": "2026-12-30"
-  },
-  "6": {
-    "bed_id": 6,
-    "plant_date": "2025-09-11",
-    "seed_date": "2026-08-13",
     "prediction": {
       "seed_days": 139,
       "plant_days": 475,
@@ -318,43 +296,43 @@
         "버터헤드": {
           "current_weight_g": 2456.3,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
           "current_weight_g": 1737.5,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
+  },
+  "6": {
+    "bed_id": 6,
+    "plant_date": "2025-09-11",
+    "seed_date": "2026-08-13",
+    "prediction": {
+      "seed_days": 140,
+      "plant_days": 476,
+      "varieties": {
+        "버터헤드": {
+          "current_weight_g": 2466.0,
+          "days_remaining": 0,
+          "target_date": "2026-12-31"
+        },
+        "카이피라": {
+          "current_weight_g": 1745.7,
+          "days_remaining": 0,
+          "target_date": "2026-12-31"
+        }
+      }
+    },
+    "updated_at": "2026-12-31"
   },
   "5": {
     "bed_id": 5,
     "plant_date": "2025-09-10",
     "seed_date": "2026-08-11",
-    "prediction": {
-      "seed_days": 141,
-      "plant_days": 476,
-      "varieties": {
-        "버터헤드": {
-          "current_weight_g": 2471.7,
-          "days_remaining": 0,
-          "target_date": "2026-12-30"
-        },
-        "카이피라": {
-          "current_weight_g": 1751.6,
-          "days_remaining": 0,
-          "target_date": "2026-12-30"
-        }
-      }
-    },
-    "updated_at": "2026-12-30"
-  },
-  "4": {
-    "bed_id": 4,
-    "plant_date": "2025-09-09",
-    "seed_date": "2026-08-10",
     "prediction": {
       "seed_days": 142,
       "plant_days": 477,
@@ -362,21 +340,21 @@
         "버터헤드": {
           "current_weight_g": 2481.4,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
           "current_weight_g": 1759.8,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
-  "3": {
-    "bed_id": 3,
-    "plant_date": "2025-09-08",
-    "seed_date": "2026-08-09",
+  "4": {
+    "bed_id": 4,
+    "plant_date": "2025-09-09",
+    "seed_date": "2026-08-10",
     "prediction": {
       "seed_days": 143,
       "plant_days": 478,
@@ -384,21 +362,21 @@
         "버터헤드": {
           "current_weight_g": 2491.1,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
           "current_weight_g": 1768.1,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
-  "2": {
-    "bed_id": 2,
-    "plant_date": "2025-09-07",
-    "seed_date": "2026-08-08",
+  "3": {
+    "bed_id": 3,
+    "plant_date": "2025-09-08",
+    "seed_date": "2026-08-09",
     "prediction": {
       "seed_days": 144,
       "plant_days": 479,
@@ -406,21 +384,21 @@
         "버터헤드": {
           "current_weight_g": 2500.8,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
           "current_weight_g": 1776.4,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
-  "1": {
-    "bed_id": 1,
-    "plant_date": "2025-09-06",
-    "seed_date": "2026-08-07",
+  "2": {
+    "bed_id": 2,
+    "plant_date": "2025-09-07",
+    "seed_date": "2026-08-08",
     "prediction": {
       "seed_days": 145,
       "plant_days": 480,
@@ -428,15 +406,37 @@
         "버터헤드": {
           "current_weight_g": 2510.5,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         },
         "카이피라": {
           "current_weight_g": 1784.6,
           "days_remaining": 0,
-          "target_date": "2026-12-30"
+          "target_date": "2026-12-31"
         }
       }
     },
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
+  },
+  "1": {
+    "bed_id": 1,
+    "plant_date": "2025-09-06",
+    "seed_date": "2026-08-07",
+    "prediction": {
+      "seed_days": 146,
+      "plant_days": 481,
+      "varieties": {
+        "버터헤드": {
+          "current_weight_g": 2520.2,
+          "days_remaining": 0,
+          "target_date": "2026-12-31"
+        },
+        "카이피라": {
+          "current_weight_g": 1792.9,
+          "days_remaining": 0,
+          "target_date": "2026-12-31"
+        }
+      }
+    },
+    "updated_at": "2026-12-31"
   }
 }
